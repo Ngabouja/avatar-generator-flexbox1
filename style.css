@@ -1,0 +1,105 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	height: 100vh;
+	align-items: center;
+	background-color: #424242;
+	font-family: "Inter";
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	width: 40%;
+	background-color: #2f2f2f;
+	gap: 20px;
+	border-radius: 12px;
+}
+
+.fond {
+	width: 100%;
+	border-top-left-radius: 12px;
+	border-top-right-radius: 12px;
+}
+
+.p1 {
+	display: flex;
+	flex-direction: row;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+
+.p2 {
+	display: flex;
+	justify-content: center;
+	padding-bottom: 20px;
+}
+
+button {
+	width: 60%;
+	background-color: #3da92e;
+	border-radius: 12px;
+	padding: 15px;
+	box-shadow: 12px 10px 2px 1px #232323;
+	border: none;
+	color: #ffffff;
+	font-weight: 700;
+	font-size: 16px;
+}
+
+.pp {
+	display: flex;
+	width: 40%;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+}
+
+.input1 {
+	display: flex;
+	flex-direction: column;
+	width: 60%;
+	gap: 10px;
+}
+
+label {
+	color: #ffffff;
+	font-weight: 700;
+	font-size: 16px;
+	line-height: 100%;
+}
+
+input {
+	background-color: #3e5662;
+	border: none;
+	border-radius: 12px;
+	padding: 12px;
+	width: 80%;
+	color: #829aa6;
+	font-weight: 700;
+	font-size: 16px;
+}
+
+.s {
+	display: flex;
+	gap: 20px;
+}
+
+hr {
+	background-color: #d9d9d9;
+	height: 1vh;
+	width: 90%;
+	border: none;
+	border-radius: 12px;
+}
+
+.hr1 {
+	display: flex;
+	justify-content: center;
+}
